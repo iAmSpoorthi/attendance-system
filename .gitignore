@@ -1,0 +1,12 @@
+
+.vscode
+
+*.pyc
+.DS_Store
+_pycache_/
+
+venv/
+
+.streamlit/
+
+dist/
