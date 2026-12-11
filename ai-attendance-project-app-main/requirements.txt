@@ -24,3 +24,5 @@ librosa
 resemblyzer
 
 opencv-python-headless
+
+openpyxl
